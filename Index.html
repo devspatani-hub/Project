@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dev Patani | Personal Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #101827;
+      color: #ffffff;
+      line-height: 1.7;
+    }
+
+    header {
+      padding: 22px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #263247;
+    }
+
+    header h2 {
+      color: #60a5fa;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 14px;
+    }
+
+    section {
+      padding: 75px 10%;
+    }
+
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero p:first-child {
+      color: #60a5fa;
+      font-weight: bold;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 65px);
+      line-height: 1.2;
+      margin: 15px 0;
+    }
+
+    h1 span {
+      color: #60a5fa;
+    }
+
+    .intro {
+      color: #bdc8d9;
+      max-width: 550px;
+      margin: 15px 0 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      width: fit-content;
+    }
+
+    h2 {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    .content {
+      color: #bdc8d9;
+      max-width: 700px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1c293c;
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid #34445c;
+    }
+
+    .card h3 {
+      color: #60a5fa;
+      margin-bottom: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #94a3b8;
+      border-top: 1px solid #263247;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 7px;
+      }
+
+      section {
+        padding: 55px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>Dev Patani.</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <p>WELCOME TO MY PORTFOLIO</p>
+    <h1>Hello, I'm <span>Dev Patani.</span></h1>
+    <h3>Computer Engineering Graduate</h3>
+    <p class="intro">
+      I'm interested in technology, problem-solving and
+      exploring new opportunities in the world of software
+      and web development. I'm continuously learning and
+      building my skills.
+    </p>
+    <a href="#about" class="btn">Discover More</a>
+  </section>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p class="content">
+      I'm Dev Patani from Ahmedabad, Gujarat, India.
+      I have a Diploma in Computer Engineering.
+      I'm passionate about technology and interested
+      in learning how digital products and websites
+      are designed and developed.
+      My goal is to keep learning, improve my skills
+      and build meaningful projects.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Technology</h3>
+        <p class="content">Computer Engineering</p>
+      </div>
+
+      <div class="card">
+        <h3>Learning</h3>
+        <p class="content">Web Development</p>
+      </div>
+
+      <div class="card">
+        <h3>Interests</h3>
+        <p class="content">Technology and Problem Solving</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="card">
+      <h3>Personal Portfolio Website</h3>
+      <p class="content">
+        My first personal website, created using HTML
+        and CSS and published on GitHub.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's Connect</h2>
+    <p class="content">
+      I'm always interested in learning, connecting
+      and exploring new opportunities.
+    </p>
+    <br>
+    <a href="mailto:devspatani@gmail.com" class="btn">
+      Contact Me
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Dev Patani. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
